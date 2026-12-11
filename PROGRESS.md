@@ -18,6 +18,7 @@ Legenda:
 | 2778 | Sum of Squares of Special Elements | Easy | Array | 🔵 |
 | 2913 | Subarrays Distinct Element Sum of Squares I | Easy | Array | 🔵 |
 | 2916 | Subarrays Distinct Element Sum of Squares II | Hard | Array | 🔴 |
+| 2295 | Replace Elements in an Array | Medium | Array | 🔴 |
 | 3105 | Longest Strictly Increasing or Strictly Decreasing Subarray | Array + Math | 🔵 |
 | 3550 | Smallest index with digit sum equal to index | Easy | Array + Math | 🔵 |
 | 3619 | Count Islands With Total Value Divisible by K | Medium | Array + BFS + DFS + Matrix | 🔴 |
@@ -140,6 +141,7 @@ Minimum Swaps to Sort by Digit Sum | Medium | Hash Table + Array | 🔴 |
 | 3723 | Apply Operations on Array to Maximize Sum of Squares | Hard | Greedy + String + Array | 🟡 |
 | 3727 | Maximum Alternating Sum of Squares | Medium | Greedy + Array | 🟢 |
 | 3789 | Minimum Cost to Acquire Required Items | Medium | Greedy + Math | 🔴 |
+| 3983 | Subsequence After One Replacement | Medium | Greedy + Two Pointers | 🔴 |
 
 ## Dynamic Programming
 
